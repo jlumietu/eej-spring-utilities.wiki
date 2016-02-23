@@ -18,8 +18,7 @@ As could be seen in pom.xml, the package dependencies are theese:
 		</exclusions>
 	</dependency>
  `
- `
-<dependency>
+ `<dependency>
 		<groupId>org.springframework</groupId>
 		<artifactId>spring-webmvc</artifactId>
 		<version>${org.springframework-version}</version>
