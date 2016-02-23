@@ -1,11 +1,11 @@
 As could be seen in pom.xml, the package dependencies are theese:
 
-`&lt;properties&gt;
+`<properties>
 	<java-version >1.6 </java-version>
 	<org.springframework-version> 4.1.1.RELEASE </org.springframework-version>
-  </properties>
+  </properties>`
 
-  <dependencies>
+ ` <dependencies>
   	<dependency>
 		<groupId>org.springframework</groupId>
 		<artifactId>spring-context</artifactId>
