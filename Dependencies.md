@@ -11,7 +11,6 @@ As could be seen in pom.xml, the package dependencies are theese:
 		<artifactId>spring-context</artifactId>
 		<version>${org.springframework-version}</version>
 		<exclusions>
-			<!-- Exclude Commons Logging in favor of SLF4j -->
 			<exclusion>
 				<groupId>commons-logging</groupId>
 				<artifactId>commons-logging</artifactId>
@@ -48,7 +47,6 @@ As could be seen in pom.xml, the package dependencies are theese:
 		<scope>compile</scope>
 	</dependency>
 	
-	<!-- Servlet -->
 	<dependency>
 		<groupId>javax.servlet</groupId>
 		<artifactId>javax.servlet-api</artifactId>
