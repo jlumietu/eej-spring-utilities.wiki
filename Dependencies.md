@@ -1,6 +1,6 @@
 As could be seen in pom.xml, the package dependencies are theese:
 
-`<properties>
+`&lt;properties&gt;
 	<java-version >1.6 </java-version>
 	<org.springframework-version> 4.1.1.RELEASE </org.springframework-version>
   </properties>
