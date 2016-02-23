@@ -5,7 +5,7 @@ As could be seen in pom.xml, the package dependencies are theese:
 	<org.springframework-version> 4.1.1.RELEASE </org.springframework-version>
   </properties>`
 
- `<dependencies>
+`<dependencies>
   	<dependency>
 		<groupId>org.springframework</groupId>
 		<artifactId>spring-context</artifactId>
@@ -17,8 +17,8 @@ As could be seen in pom.xml, the package dependencies are theese:
 			</exclusion>
 		</exclusions>
 	</dependency>
- `
- `<dependency>
+`
+`<dependency>
 		<groupId>org.springframework</groupId>
 		<artifactId>spring-webmvc</artifactId>
 		<version>${org.springframework-version}</version>
