@@ -1,10 +1,10 @@
 As could be seen in pom.xml, the package dependencies are theese:
 
-`<properties>
+`
+  <properties>
 	<java-version>1.6</java-version>
 	<org.springframework-version>4.1.1.RELEASE</org.springframework-version>
   </properties>
-  
   <dependencies>
   	<dependency>
 		<groupId>org.springframework</groupId>
@@ -46,7 +46,6 @@ As could be seen in pom.xml, the package dependencies are theese:
 		</exclusions>
 		<scope>compile</scope>
 	</dependency>
-	
 	<dependency>
 		<groupId>javax.servlet</groupId>
 		<artifactId>javax.servlet-api</artifactId>
